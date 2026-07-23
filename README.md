@@ -194,10 +194,3 @@ If you spot a broken link, please open an issue so it can be fixed quickly.
 
 ---
 
-<div align="center">
-
-**⭐ If you find this list useful, please star the repo — it helps others discover it too! ⭐**
-
-Maintained by [Ashish Patel](https://www.linkedin.com/in/ashishpatel2604/)
-
-</div>
