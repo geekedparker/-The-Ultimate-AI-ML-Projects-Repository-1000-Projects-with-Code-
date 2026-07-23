@@ -1,8 +1,6 @@
 <div align="center">
 
-# 🚀 500+ AI, Machine Learning, Deep Learning, Computer Vision & NLP Projects (with Code)
-
-![Colorful Futuristic Technology Poster](https://raw.githubusercontent.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code/main/images/Colorful%20Futuristic%20Technology%20Poster.gif)
+![500+ AI, Machine Learning, Deep Learning, Computer Vision & NLP Projects](https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:7C3AED,100:DB2777&height=180&section=header&text=500%2B%20AI%20%26%20ML%20Projects%20with%20Code&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Machine%20Learning%20%C2%B7%20Deep%20Learning%20%C2%B7%20Computer%20Vision%20%C2%B7%20NLP&descAlignY=60&descSize=18)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashishpatel2604/)
 ![Stars](https://img.shields.io/github/stars/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code?style=for-the-badge)
@@ -196,10 +194,6 @@ If you spot a broken link, please open an issue so it can be fixed quickly.
 
 ---
 
-<div align="center">
 
-**⭐ If you find this list useful, please star the repo — it helps others discover it too! ⭐**
 
-Maintained by [Ashish Patel](https://www.linkedin.com/in/ashishpatel2604/)
 
-</div>
